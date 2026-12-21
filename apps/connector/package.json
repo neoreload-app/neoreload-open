@@ -1,0 +1,13 @@
+{
+  "name": "@neoreload/connector",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "neoreload-sell": "./src/cli.js"
+  },
+  "main": "./src/connector.js",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

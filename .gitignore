@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+*wallet*.json
+contracts/out/
+contracts/cache/
+contracts/broadcast/

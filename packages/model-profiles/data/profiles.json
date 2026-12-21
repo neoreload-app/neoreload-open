@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "models": {
+    "deepseek-v4-flash": {
+      "type": "text",
+      "inputs": ["text"],
+      "outputs": ["text"],
+      "contextWindow": 128000,
+      "stripImages": true,
+      "mapThinkingToReasoningEffort": true,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": [],
+      "maxBodyBytes": 8388608
+    },
+    "deepseek-v4-pro": {
+      "type": "text",
+      "inputs": ["text"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "stripImages": true,
+      "mapThinkingToReasoningEffort": true,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": [],
+      "maxBodyBytes": 8388608
+    },
+    "claude-fable-5-2": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": ["temperature"]
+    },
+    "claude-sonnet-5": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": ["temperature"]
+    },
+    "claude-sonnet-4-6": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": ["temperature"]
+    },
+    "claude-haiku-4-5": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": ["temperature"]
+    },
+    "claude-opus-4-7": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": ["temperature"]
+    },
+    "claude-opus-5": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": ["temperature"]
+    },
+    "gpt-6.3-astra": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 256000,
+      "maxTokensParam": "max_completion_tokens",
+      "minMaxCompletionTokens": 16,
+      "dropParams": []
+    },
+    "gpt-5.4": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 256000,
+      "maxTokensParam": "max_completion_tokens",
+      "dropParams": []
+    },
+    "glm-5.1": {
+      "type": "text",
+      "inputs": ["text"],
+      "outputs": ["text"],
+      "contextWindow": 128000,
+      "dropParams": []
+    },
+    "glm-5.3-flash": {
+      "type": "text",
+      "inputs": ["text"],
+      "outputs": ["text"],
+      "contextWindow": 128000,
+      "dropParams": []
+    },
+    "kimi-k3": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 256000,
+      "dropParams": []
+    },
+    "qwen4-max": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 256000,
+      "dropParams": []
+    },
+    "minimax-m4": {
+      "type": "text",
+      "inputs": ["text"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "dropParams": []
+    },
+    "minimax-m3-1-flash": {
+      "type": "text",
+      "inputs": ["text"],
+      "outputs": ["text"],
+      "contextWindow": 200000,
+      "dropParams": []
+    },
+    "gemini-4-neon": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "dropParams": ["top_k"]
+    },
+    "gemini-4-hydrogen": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "dropParams": ["top_k"]
+    },
+    "gemini-4-carbon": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "dropParams": ["top_k"]
+    },
+    "gemini-helium": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "dropParams": ["top_k"]
+    },
+    "gemini-3.8-flash": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "dropParams": ["top_k"],
+      "trimTrailingModelTurn": true
+    },
+    "gemini-3.5-flash-lite": {
+      "type": "text",
+      "inputs": ["text", "image"],
+      "outputs": ["text"],
+      "contextWindow": 1048576,
+      "dropParams": ["top_k"],
+      "requiresThoughtSignature": true
+    },
+    "seedream-v5": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1424:800", "tall": "800:1424", "landscape": "1248:832", "portrait": "832:1248" },
+        "2k": { "square": "2048:2048", "wide": "2816:1584", "tall": "1584:2816", "landscape": "2496:1664", "portrait": "1664:2496" },
+        "4k": { "square": "2880:2880", "wide": "3840:2160", "tall": "2160:3840", "landscape": "3504:2336", "portrait": "2336:3504" }
+      }
+    },
+    "grok-imagine-image-2-0": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1280:720", "tall": "720:1280", "landscape": "1248:832", "portrait": "832:1248" },
+        "2k": { "square": "2048:2048", "wide": "2816:1584", "tall": "1584:2816", "landscape": "2496:1664", "portrait": "1664:2496" }
+      }
+    },
+    "ideogram-v4-6": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "2k": { "square": "2048:2048", "wide": "2560:1440", "tall": "1440:2560", "landscape": "2496:1664", "portrait": "1664:2496" },
+        "4k": { "square": "4096:4096", "wide": "4096:2304", "tall": "2304:4096", "landscape": "3840:2560", "portrait": "2560:3840" }
+      }
+    },
+    "ideogram-v4-5": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1280:720", "tall": "720:1280", "landscape": "1248:832", "portrait": "832:1248" },
+        "2k": { "square": "2048:2048", "wide": "2560:1440", "tall": "1440:2560", "landscape": "2496:1664", "portrait": "1664:2496" }
+      }
+    },
+    "nano-banana-3": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1344:756", "tall": "756:1344", "landscape": "1248:832", "portrait": "832:1248" },
+        "2k": { "square": "2048:2048", "wide": "2720:1530", "tall": "1530:2720", "landscape": "2496:1664", "portrait": "1664:2496" },
+        "4k": { "square": "4096:4096", "wide": "5440:3060", "tall": "3060:5440", "landscape": "4992:3328", "portrait": "3328:4992" }
+      }
+    },
+    "nano-banana-2": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1376:768", "tall": "768:1376", "landscape": "1264:848", "portrait": "848:1264" },
+        "2k": { "square": "2048:2048", "wide": "3168:1344", "tall": "1344:3168", "landscape": "2528:1696", "portrait": "1696:2528" },
+        "4k": { "square": "4096:4096", "wide": "6336:2688", "tall": "2688:6336", "landscape": "5056:3392", "portrait": "3392:5056" }
+      }
+    },
+    "nano-banana-pro": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1344:768", "tall": "768:1344", "landscape": "1184:864", "portrait": "864:1184" },
+        "2k": { "square": "2048:2048", "wide": "3168:1344", "tall": "1344:3168", "landscape": "2528:1696", "portrait": "1696:2528" },
+        "4k": { "square": "4096:4096", "wide": "6336:2688", "tall": "2688:6336", "landscape": "5056:3392", "portrait": "3392:5056" }
+      }
+    },
+    "minimax-h3-image": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1376:768", "tall": "768:1376", "landscape": "1248:832", "portrait": "832:1248" },
+        "2k": { "square": "2048:2048", "wide": "2720:1536", "tall": "1536:2720", "landscape": "2496:1664", "portrait": "1664:2496" },
+        "4k": { "square": "4096:4096", "wide": "7104:2368", "tall": "2368:7104", "landscape": "5024:3360", "portrait": "3360:5024" }
+      }
+    },
+    "gpt-image-2.6-flare": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "forceQuality": "low",
+      "tiers": {
+        "1k": { "square": "1920:1920", "wide": "1920:1088", "tall": "1088:1920", "landscape": "1920:1280", "portrait": "1280:1920" },
+        "2k": { "square": "2560:2560", "wide": "2560:1440", "tall": "1440:2560", "landscape": "2560:1712", "portrait": "1712:2560" }
+      }
+    },
+    "gpt-image-2.6-sunburst": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "forceQuality": "low",
+      "tiers": {
+        "1k": { "square": "1920:1920", "wide": "1920:1088", "tall": "1088:1920", "landscape": "1920:1280", "portrait": "1280:1920" },
+        "2k": { "square": "2560:2560", "wide": "2560:1440", "tall": "1440:2560", "landscape": "2560:1712", "portrait": "1712:2560" }
+      }
+    },
+    "gpt-image-2.5-flare": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "forceQuality": "low",
+      "tiers": {
+        "1k": { "square": "1920:1920", "wide": "1920:1088", "tall": "1088:1920", "landscape": "1920:1280", "portrait": "1280:1920" },
+        "2k": { "square": "2560:2560", "wide": "2560:1440", "tall": "1440:2560", "landscape": "2560:1712", "portrait": "1712:2560" }
+      }
+    },
+    "gpt-image-2.5-sunburst": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "forceQuality": "low",
+      "tiers": {
+        "1k": { "square": "1920:1920", "wide": "1920:1088", "tall": "1088:1920", "landscape": "1920:1280", "portrait": "1280:1920" },
+        "2k": { "square": "2560:2560", "wide": "2560:1440", "tall": "1440:2560", "landscape": "2560:1712", "portrait": "1712:2560" }
+      }
+    },
+    "gpt-image-2": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "forceQuality": "low",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1920:1088", "tall": "1088:1920", "landscape": "1280:832", "portrait": "832:1280" }
+      }
+    },
+    "muse-image": {
+      "type": "image",
+      "ratioFormat": "colon",
+      "tiers": {
+        "1k": { "square": "1024:1024", "wide": "1344:768", "tall": "768:1344", "landscape": "1248:832", "portrait": "832:1248" }
+      }
+    },
+    "tts-elevenlabs-turbo-v2-5": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "tts-elevenlabs-v4": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "tts-elevenlabs-v4-turbo": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "deepgram-aura-2-thalia": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "deepgram-aura-2-andromeda": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "deepgram-aura-2-apollo": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "deepgram-aura-asteria": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    },
+    "deepgram-aura-luna": {
+      "type": "audio",
+      "inputs": ["text"],
+      "outputs": ["audio"],
+      "formats": ["mp3"],
+      "customVoices": true
+    }
+  }
+}
