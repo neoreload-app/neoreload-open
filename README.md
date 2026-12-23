@@ -36,6 +36,13 @@ forge test -vv
 2. **Relayer cannot inflate allowance:** gasless deposits enforce `allowanceCap <= newly deposited amount`.
 3. **Seller keys never leave seller machines:** connector opens outbound WSS only (zero port-forwarding, zero ETH gas).
 
+## Live Milestones (Base Mainnet)
+
+- **Escrow Contract:** `0x11Cb121039A8e48dDAF98A327833BFFE2Db1DB3e` (verified on BaseScan & Sourcify `exact_match`)
+- **Gasless EIP-3009 Deposit #2 (>24h post-deploy):** [`0xbd74c718...91ffe6`](https://basescan.org/tx/0xbd74c71827de9c15856a04e2fcb65d3f5399f0f787d5dacfae35cca24191ffe6) (block `73971505`)
+- **Automated On-Chain Settlement #1:** `pendingClaims(1)` live with exact `1.00%` fee split (`sellerNet = 9,931`, `fee = 100` micro-USDC)
+- **Roadmap & `$NEORL` Tokenomics Research:** [docs/TOKENOMICS-AND-ROADMAP.md](./docs/TOKENOMICS-AND-ROADMAP.md) *(draft research only — no token currently exists)*
+
 ## Links
 
 - App & Live Explorer: https://neoreload.app
