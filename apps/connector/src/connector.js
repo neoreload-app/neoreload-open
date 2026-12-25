@@ -1,5 +1,5 @@
 import WebSocket from "ws";
-import { MsgType, decodeMsg, encodeMsg } from "../../../packages/protocol/src/index.js";
+import { MsgType, decodeMsg, encodeMsg } from "./protocol.js";
 
 /**
  * NeoReload Seller Connector (Mode A — Outbound WSS, Multi-Upstream)

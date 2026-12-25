@@ -1,12 +1,40 @@
 {
   "name": "@neoreload/connector",
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "description": "Non-custodial outbound WSS seller connector for NeoReload AI marketplace on Base. Zero port-forward, zero ETH gas, API keys stay local.",
   "license": "MIT",
   "type": "module",
+  "homepage": "https://neoreload.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/neoreload-app/neoreload-open.git",
+    "directory": "apps/connector"
+  },
+  "keywords": [
+    "neoreload",
+    "ai-marketplace",
+    "openai-compatible",
+    "base",
+    "usdc",
+    "websocket",
+    "connector"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "bin": {
     "neoreload-sell": "./src/cli.js"
   },
   "main": "./src/connector.js",
+  "exports": {
+    ".": "./src/connector.js",
+    "./protocol": "./src/protocol.js"
+  },
   "dependencies": {
     "ws": "^8.18.0"
   }
