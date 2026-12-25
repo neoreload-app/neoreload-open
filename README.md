@@ -36,6 +36,13 @@ forge test -vv
 2. **Relayer cannot inflate allowance:** gasless deposits enforce `allowanceCap <= newly deposited amount`.
 3. **Seller keys never leave seller machines:** connector opens outbound WSS only (zero port-forwarding, zero ETH gas).
 
+### Draft Protocol Suite (`contracts/src/draft/` — NOT DEPLOYED ON MAINNET)
+- `NeoReloadToken.sol`: Fixed `1,000,000,000` supply, **no `mint()`**, `0%` transfer tax, no blacklist.
+- `NeoReloadVesting.sol`: Immutable cliff + linear vesting vault (`12m cliff + 36m linear` team schedule example).
+- `NeoReloadSellerStaking.sol`: Seller security bond vault with `7d` unbonding timelock and multisig slashing for proven fraud.
+- Run all unit tests locally: `cd contracts && forge test -vv` (`8/8 PASS` including `NeoReloadEscrow` + draft `$NEORL` suite).
+> **Disclaimer:** None of the draft `$NEORL` contracts are deployed on mainnet. No `$NEORL` token exists, is sold, or is traded on any blockchain.
+
 ## Live Milestones (Base Mainnet)
 
 - **Escrow Contract:** `0x11Cb121039A8e48dDAF98A327833BFFE2Db1DB3e` (verified on BaseScan & Sourcify `exact_match`)
