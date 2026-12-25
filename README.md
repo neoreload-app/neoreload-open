@@ -45,6 +45,8 @@ forge test -vv
 
 ## Live Milestones (Base Mainnet)
 
+- **48h Governance Timelock (`NeoReloadTimelock`):** `0xd0331D7E39E2146fb0f8a181d86Fe0B9f76Fe373` (deploy tx [`0x208b32ec...02c9`](https://basescan.org/tx/0x208b32ec6f874c0b9da26d580ff25316faf48dfd0b2dc2f53e2bd8c6742002c9), block `74876310`, `delay = 172800s` / 48h, `admin` upgradeable to Safe 2-of-3 only through the timelock itself)
+
 - **Escrow Contract:** `0x11Cb121039A8e48dDAF98A327833BFFE2Db1DB3e` (verified on BaseScan & Sourcify `exact_match`)
 - **Gasless EIP-3009 Deposit #2 (>24h post-deploy):** [`0xbd74c718...91ffe6`](https://basescan.org/tx/0xbd74c71827de9c15856a04e2fcb65d3f5399f0f787d5dacfae35cca24191ffe6) (block `73971505`)
 - **Automated On-Chain Settlement #1:** `pendingClaims(1)` live with exact `1.00%` fee split (`sellerNet = 9,931`, `fee = 100` micro-USDC)
